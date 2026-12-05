@@ -1,0 +1,15 @@
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\obj\Debug\net10.0\pizzaria_nicollas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\obj\Debug\net10.0\pizzaria_nicollas.AssemblyInfoInputs.cache
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\obj\Debug\net10.0\pizzaria_nicollas.AssemblyInfo.cs
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\obj\Debug\net10.0\pizzaria_nicollas.csproj.CoreCompileInputs.cache
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\bin\Debug\net10.0\pizzaria_nicollas.exe
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\bin\Debug\net10.0\pizzaria_nicollas.deps.json
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\bin\Debug\net10.0\pizzaria_nicollas.runtimeconfig.json
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\bin\Debug\net10.0\pizzaria_nicollas.dll
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\bin\Debug\net10.0\pizzaria_nicollas.pdb
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\obj\Debug\net10.0\pizzaria_nicollas.dll
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\obj\Debug\net10.0\refint\pizzaria_nicollas.dll
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\obj\Debug\net10.0\pizzaria_nicollas.pdb
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\obj\Debug\net10.0\pizzaria_nicollas.genruntimeconfig.cache
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\obj\Debug\net10.0\ref\pizzaria_nicollas.dll
+C:\Users\ynick\source\repos\pizzaria_nicollas\pizzaria_nicollas\obj\Debug\net10.0\pizzaria.E7B27021.Up2Date
